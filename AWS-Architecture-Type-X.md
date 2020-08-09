@@ -1,1 +1,1 @@
-![AWS Architecture Type X](wiki/images/AWSarch_introduction.png)
+![AWS Architecture Type X](images/AWSarch_introduction.png)
